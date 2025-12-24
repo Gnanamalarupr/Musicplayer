@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify UI | Professional Aligned</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <div class="app">
+        <div class="main">
+
+            <section class="left">
+                <h3 class="section-title">Now Playing</h3>
+
+                <div class="album-art">
+                    <i class="ph-fill ph-music-notes"></i>
+                </div>
+
+                <div class="song-info">
+                    <h2>Blinding Lights</h2>
+                    <p>The Weeknd</p>
+                </div>
+
+                <div class="progress-container">
+                    <div class="time-stamps">
+                        <span>1:25</span>
+                        <span>3:20</span>
+                    </div>
+                    <div class="progress-bar">
+                        <span class="fill"></span>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="right">
+                <h3 class="section-title">Your Playlist</h3>
+
+                <div class="scroll-area">
+                    <div class="track active">
+                        <div class="track-details">
+                            <strong>Maruvarthai peasathey</strong>
+                            <span>Sid sriram</span>
+                        </div>
+                        <span class="duration">3:20</span>
+                    </div>
+
+                    <div class="track">
+                        <div class="track-details">
+                            <strong>Golden sparrow</strong>
+                            <span>Subhlashini</span>
+                        </div>
+                        <span class="duration">3:53</span>
+                    </div>
+
+                    <div class="track">
+                        <div class="track-details">
+                            <strong>Levitating</strong>
+                            <span>Dua Lipa</span>
+                        </div>
+                        <span class="duration">3:24</span>
+                    </div>
+
+                    <div class="track">
+                        <div class="track-details">
+                            <strong>Stay</strong>
+                            <span>Justin Bieber</span>
+                        </div>
+                        <span class="duration">2:21</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <footer class="bottom">
+            <button class="btn-secondary"><i class="ph-fill ph-skip-back"></i></button>
+            
+            <input type="checkbox" id="play-toggle" hidden>
+            <label for="play-toggle" class="btn-play">
+                <i class="ph-fill ph-play play-icon"></i>
+                <i class="ph-fill ph-pause pause-icon"></i>
+            </label>
+
+            <button class="btn-secondary"><i class="ph-fill ph-skip-forward"></i></button>
+        </footer>
+    </div>
+
+</body>
+</html>
